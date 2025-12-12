@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Arigela Uma Vijaya Durga — Portfolio</title>
+  <meta name="description" content="Portfolio of Arigela Uma Vijaya Durga — Final-year B.Tech Computer Science student" />
+  <style>
+    :root{
+      --bg:#ffffff;
+      --text:#0b1220;
+      --muted:#56606a;
+      --accent:#0066cc;
+      --card:#f7f9fb;
+      --radius:12px;
+      --maxw:1000px;
+      --gap:16px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      display:flex;
+      justify-content:center;
+      padding:28px 16px;
+    }
+    .wrap{width:100%; max-width:var(--maxw);}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#4aa3ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:white}
+    h1{font-size:20px;margin:0}
+    nav a{color:var(--muted);text-decoration:none;margin-left:12px;font-size:14px}
+
+    main{display:grid;grid-template-columns:320px 1fr;gap:28px}
+    .card{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(14,24,40,0.04)}
+
+    /* UPDATED HEIGHT FOR PROFILE IMAGE */
+    .profile .avatar{
+      width:100%;
+      height:340px;   /* PERFECT FOR 1188×1600 IMAGE */
+      border-radius:10px;
+      overflow:hidden;
+      background:#eef3f8;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border:1px solid #eef4ff;
+    }
+    .profile .avatar img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+
+    .profile h2{margin:14px 0 6px}
+    .muted{color:var(--muted)}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .skill{background:white;padding:7px 10px;border-radius:999px;font-size:13px;border:1px solid #e6eef8;color:var(--text)}
+
+    .projects-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:12px}
+    .project{background:white;padding:14px;border-radius:10px;border:1px solid #eef4ff}
+    .project h3{margin:0 0 6px;font-size:16px}
+    .project p{margin:0 0 8px;color:var(--muted);font-size:13px}
+
+    footer{margin-top:16px;color:var(--muted);font-size:13px}
+
+    .utilities{display:flex;gap:10px;align-items:center}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600;border:none;cursor:pointer}
+    .btn-primary{background:var(--accent);color:white}
+    .btn-ghost{background:transparent;border:1px solid #dfeeff;color:var(--accent)}
+
+    @media (max-width:900px){
+      main{grid-template-columns:1fr;}
+      .profile .avatar{height:260px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">AU</div>
+        <div>
+          <h1>Arigela Uma Vijaya Durga</h1>
+          <div class="muted" style="font-size:13px">Final-year B.Tech Computer Science Student</div>
+        </div>
+      </div>
+
+      <nav class="utilities">
+        <a class="btn btn-primary" href="resume.pdf" download>Download Resume</a>
+        <a class="btn" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/uma-arigela-b36baa325" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </nav>
+    </header>
+
+    <main>
+      <aside class="card profile">
+        <div class="avatar">
+          <img src="uma.png" alt="Profile photo" onerror="this.style.display='none'">
+        </div>
+
+        <h2>Arigela Uma Vijaya Durga</h2>
+        <p class="muted">Nidigatla, Rajahmundry, A.P, INDIA — 533102</p>
+
+        <div style="margin-top:12px">
+          <strong>Contact</strong>
+          <div class="muted" style="font-size:13px;margin-top:8px">
+            Email: <a href="mailto:umaarigela19@gmail.com">umaarigela19@gmail.com</a><br>
+            Phone: 6309389410
+          </div>
+        </div>
+
+        <div style="margin-top:14px">
+          <strong>Technical Skills</strong>
+          <div class="skills">
+            <div class="skill">Java</div>
+            <div class="skill">SQL</div>
+            <div class="skill">DBMS</div>
+            <div class="skill">HTML</div>
+            <div class="skill">VS Code</div>
+            <div class="skill">Google Colab</div>
+            <div class="skill">MS Office</div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px">
+          <strong>Soft skills</strong>
+          <ul style="color:var(--muted);margin:8px 0 0 18px;padding:0;font-size:13px">
+            <li>Communication & Presentation</li>
+            <li>Team Collaboration & Leadership</li>
+            <li>Problem-Solving & Analytical Thinking</li>
+            <li>Adaptability & Time Management</li>
+          </ul>
+        </div>
+
+        <div style="margin-top:14px">
+          <strong>Education</strong>
+          <div class="muted" style="font-size:13px;margin-top:8px">
+            <div><strong>Vel Tech University</strong> — B.Tech (2022 - 2026) | CGPA: 8.9</div>
+            <div style="margin-top:6px"><strong>Shri Shiridi Sai Junior College</strong> — Intermediate (2020 - 2022) | 8.0</div>
+            <div style="margin-top:6px"><strong>Shri Shiridi Sai School</strong> — Secondary (2019 - 2020) | 9.8</div>
+          </div>
+        </div>
+      </aside>
+
+      <section>
+        <div class="card">
+          <h2>Profile</h2>
+          <p class="muted" style="margin-top:8px;line-height:1.5">
+            I am a final-year B.Tech Computer Science student with a strong foundation in programming and problem-solving.
+            I have applied technical knowledge to projects that demanded adaptability, precision, and timely delivery under pressure.
+            I bring experience in project management, leadership and collaboration, and I enjoy building practical, impact-driven solutions.
+          </p>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <div style="display:flex;align-items:center;justify-content:space-between">
+            <h2 style="margin:0">Projects</h2>
+            <div class="muted" style="font-size:13px">Selected work</div>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project">
+              <h3>AI Resume Screening System</h3>
+              <p>Built an AI-based web app to automate resume shortlisting using TF-IDF and cosine similarity to match job descriptions.
+              Created a Streamlit interface for file uploads and job description input. Technology: Python, Streamlit, scikit-learn, PDFPlumber, NLP.</p>
+            </article>
+
+            <article class="project">
+              <h3>Railway Accident Prevention System</h3>
+              <p>Designed an automated safety prototype using sensors and microcontrollers to prevent platform accidents. Implemented retractable protective sheet mechanism and real-time detection with Arduino and ultrasonic sensors.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h2>Certifications & Seminars</h2>
+          <ul style="color:var(--muted);margin:8px 0 0 18px;padding:0;font-size:13px">
+            <li>Programming Essentials in Python</li>
+            <li>Cloud-based Secure Data Deduplication: Challenges and Solutions</li>
+            <li>Career Opportunities in Artificial Intelligence</li>
+            <li>Data Structures & Algorithms using Python</li>
+            <li>SQL by Newton School</li>
+            <li>English for Beginners by Infosys Springboard</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h2>Achievements</h2>
+          <ul style="color:var(--muted);margin:8px 0 0 18px;padding:0;font-size:13px">
+            <li>1st Prize — Led team in She Creates (Tantrotsav) at Amrita University</li>
+            <li>Academic Excellence Medal for consistent top performance</li>
+            <li>Represented school in Throw Ball tournaments</li>
+            <li>Active participant in cultural events and team activities</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h2>Contact</h2>
+          <p class="muted" style="margin-top:8px">Email: <a href="mailto:umaarigela19@gmail.com">umaarigela19@gmail.com</a> — Phone: 6309389410</p>
+          <footer>© <span id="year"></span> Arigela Uma Vijaya Durga</footer>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+          
